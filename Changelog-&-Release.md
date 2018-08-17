@@ -2,17 +2,17 @@
 ## v0.1
  - 
 Main features:
- - [ ] Structure: 3 sections in tabs: People, Startups, Orgs
+ - [x] Structure: 3 sections in tabs: People, Startups, Orgs
  - [x] Navigation: Full list per section (without dynamic/progressive loading)
  - [ ] Navigation: Geo-location restricted to 100m around Campus location
+ - [ ] UX-Navigation: Intro screens (copy) to manage geo-permission
  - [ ] Navigation: User requests for updates/new data/data removal managed by Google Form
  - [ ] Navigation/UI: Zoom to fullscreen for detail (on click)
- - [ ] [UX/UI: pre-loading animation](https://github.com/CampusMadridProjects/directory-frontend/issues/6)
+ - [x] [UX/UI: pre-loading animation](https://github.com/CampusMadridProjects/directory-frontend/issues/6)
  - [ ] [Analytics](https://github.com/CampusMadridProjects/directory-frontend/issues/4)
  - [x] Search: By name, description, job title, floor, skills, startup/org
  - [ ] Search/Navigation: 1 level filtering by using labels (per skills) in top navigation bar
  - [x] Cross-device: Desktop, mobile web and PGA (by including icon to home screen)
- - [ ] UX-Navigation: Intro screens (copy) to manage geo-permission
 
 # Changelog
 -

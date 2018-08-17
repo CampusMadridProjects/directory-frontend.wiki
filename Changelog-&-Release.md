@@ -12,6 +12,7 @@ Main features:
  - [x] Search: By name, description, job title, floor, skills, startup/org
  - [ ] Search/Navigation: 1 level filtering by using labels (per skills) in top navigation bar
  - [x] Cross-device: Desktop, mobile web and PGA (by including icon to home screen)
+ - [ ] UX-Navigation: Intro screens (copy) to manage geo
 
 # Changelog
 -

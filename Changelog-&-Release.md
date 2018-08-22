@@ -1,6 +1,7 @@
 # Release
 ## v0.1
- - 
+Current work, is in [v1-candidate](https://github.com/CampusMadridProjects/directory-frontend/tree/v1-candidate) branch.
+
 Main features:
  - [x] Structure: 3 sections in tabs: People, Startups, Orgs
  - [x] Navigation: Full list per section (without dynamic/progressive loading)

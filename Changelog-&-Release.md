@@ -4,9 +4,9 @@
 Main features:
  - [x] Structure: 3 sections in tabs: People, Startups, Orgs
  - [x] Navigation: Full list per section (without dynamic/progressive loading)
- - [ ] Navigation: Geo-location restricted to 100m around Campus location
+ - [x] Navigation: Geo-location restricted to 100m around Campus location
  - [x] UX-Navigation: Intro screens (design/copy) to manage geo-permission 
- - [ ] Navigation: User requests for updates/new data/data removal managed by Google Form
+ - [x] Navigation: User requests for updates/new data/data removal managed by Google Form
  - [ ] Navigation/UI: Zoom to fullscreen for detail (on click)
  - [x] [UX/UI: pre-loading animation](https://github.com/CampusMadridProjects/directory-frontend/issues/6)
  - [ ] [Analytics](https://github.com/CampusMadridProjects/directory-frontend/issues/4)
